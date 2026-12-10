@@ -6297,4 +6297,32 @@ void main() {
 }
 </style>
 
+<script id="fkj-mobile-panel-v3">
+(function(){
+  function ready(fn){ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',fn);}else{fn();} }
+  ready(function(){
+    var panel=document.querySelector('.control-panel');
+    if(!panel) return;
+    function off(id){
+      var b=document.getElementById(id);
+      if(!b) return true;
+      return b.getAttribute('aria-expanded')!=='true';
+    }
+    function maybeClose(){
+      if(window.innerWidth>760) return;
+      if(!document.body.classList.contains('fkj-panel-open')) return;
+      if(off('settings-toggle') && off('guide-toggle')){
+        document.body.classList.remove('fkj-panel-open');
+      }
+    }
+    document.addEventListener('click',function(e){
+      var t=e.target;
+      if(t && t.closest && t.closest('#settings-toggle,#guide-toggle')){
+        setTimeout(maybeClose,320);
+      }
+    },true);
+  });
+})();
+</script>
+
 </body></html>
