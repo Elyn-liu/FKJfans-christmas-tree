@@ -1,0 +1,612 @@
+@font-face{font-family:'Dancing Script';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/DancingScript.woff2) format('woff2')}
+#photo-shortcuts{display:flex;flex-wrap:wrap;gap:8px;max-width:220px;margin-top:15px}#photo-shortcuts button{padding:3px;width:38px;height:38px;border-radius:50%;border-color:#c7a76b;background:#12251b}#photo-shortcuts img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+:root{font-family:Segoe UI,Microsoft YaHei,sans-serif;color:#e9e6d9;background:#07140f;color-scheme:dark}*{box-sizing:border-box}body{margin:0;overflow:hidden}button,select{font:inherit;font-size:14px;border:1px solid #75674466;color:#eadab6;background:#17251ee8;border-radius:7px;padding:9px 12px}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}button:hover:not(:disabled){border-color:#d9b972;background:#344331}:focus-visible{outline:2px solid #edc87b;outline-offset:4px}.quiet{background:transparent}.subtle{color:#a3b0a2;font-size:12px;line-height:1.7}#scene{position:fixed;inset:0;touch-action:none}#scene canvas{display:block;width:100%;height:100%}.topbar{position:absolute;top:32px;left:40px;right:40px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.topbar>*{pointer-events:auto}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:#e7c685;font-size:32px}.brand>span{font-size:20px;letter-spacing:4px}.brand small{display:block;font-size:9px;letter-spacing:2px;margin-top:7px;color:#a8ac8a}.top-actions{display:flex;align-items:center;gap:24px}.privacy{font-size:12px;color:#a3af9c}.intro{position:absolute;top:24%;left:6%;pointer-events:none}.intro>*{pointer-events:auto}.edition{font-size:10px;letter-spacing:3px;color:#b4a26f}h1{font-family:Georgia,Songti SC,SimSun,serif;font-size:clamp(34px,3.8vw,60px);font-weight:400;letter-spacing:5px;line-height:1.45;margin:20px 0 18px;text-shadow:0 2px 22px #05120d}.intro p{font-size:14px;color:#b1b8a7;line-height:2.1;margin-bottom:27px}.upload-button{display:inline-block;padding:13px 21px;color:#14251c;background:#dfc18b;border:1px solid #f4daa3;border-radius:5px;cursor:pointer;font-size:14px}#photo-status{max-width:245px;margin-top:12px}.scene-caption{position:absolute;bottom:160px;left:48%;transform:translateX(-25%);text-align:center;pointer-events:none}.scene-caption span{font-size:9px;letter-spacing:4px;color:#9d9b72}.scene-caption strong{display:block;font-family:Georgia,SimSun,serif;font-size:19px;font-weight:400;letter-spacing:5px;margin-top:10px;color:#dfd6b5}.control-panel{position:absolute;right:34px;top:24%;width:286px;padding:19px;background:linear-gradient(135deg,#14271de8,#0a1b14e8);border:1px solid #7c805536;border-radius:12px;backdrop-filter:blur(15px);max-height:65vh;overflow:auto;scrollbar-width:thin}.panel-title{display:flex;justify-content:space-between;font-size:15px;color:#ddc28b;align-items:center}#connection{font-size:11px;color:#9fad99}.gesture-guide{display:grid;gap:4px;margin:15px 0}.gesture-guide>div{display:flex;gap:14px;align-items:center;padding:9px;border-radius:6px}.gesture-guide>div.active{background:#b49c4826;box-shadow:inset 2px 0 #e5c375}.gesture-guide b{font-size:23px;font-weight:400}.gesture-guide span{font-size:14px}.gesture-guide small{font-size:11px;color:#9eac98;margin-left:12px}.camera-row{display:flex;flex-wrap:wrap;gap:7px}.camera-row select{width:100%;font-size:12px;max-width:100%;margin-bottom:3px}.camera-row #start{flex:1;background:#d9bb80;color:#14251c}.camera-row button{font-size:12px}#status{font-size:12px;color:#a1b09c;line-height:1.8;margin-top:10px}#status.error{color:#ffb6a1}details{margin-top:13px;border-top:1px solid #77856633;padding-top:12px}summary{cursor:pointer;font-size:12px;color:#9fae99;display:flex;justify-content:space-between}#gesture{color:#dbc18b}.preview{position:relative;aspect-ratio:16/9;background:#07140e;margin-top:12px;border-radius:6px;overflow:hidden}.preview video,.preview canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.mirror video,.mirror canvas{transform:scaleX(-1)}#placeholder{position:absolute;inset:0;display:grid;place-items:center;font-size:11px;color:#7e927e}#placeholder[hidden]{display:none}.diagnostics{font-size:10px;color:#92a18c;display:flex;justify-content:space-between;gap:8px;margin:7px 0}#device{max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.checks{display:flex;gap:20px;font-size:12px;margin:10px 0}.threshold-label{font-size:12px;display:flex;justify-content:space-between}input{accent-color:#dbbf7f}input[type=range]{width:100%}.shape-dock{position:absolute;bottom:64px;left:50%;transform:translateX(-50%);display:flex;padding:7px;gap:5px;background:#0c1c14ed;backdrop-filter:blur(12px);border:1px solid #a38d5340;border-radius:12px}.shape-dock button{border:1px solid transparent;background:transparent;min-width:90px;font-size:12px;color:#a3af99;padding:10px 14px}.shape-dock button span{font-size:20px;display:block;margin-bottom:5px}.shape-dock button.selected{background:#bca16422;border-color:#beaa6355;color:#f3d79b}footer{position:absolute;bottom:18px;left:40px;right:40px;display:flex;align-items:center;gap:15px;color:#839780;font-size:11px;letter-spacing:1px}footer>span:first-child{flex:1;font-size:9px;letter-spacing:2px}footer button,footer select{font-size:11px;padding:6px 9px}#hand-cursor{position:fixed;pointer-events:none;width:36px;height:36px;margin:-18px;border:1px solid #f4d593;border-radius:50%;z-index:20;box-shadow:0 0 22px #e4ba6855}#hand-cursor span{display:block;width:5px;height:5px;background:#f8d99e;border-radius:50%;margin:14px}#hand-cursor.target{background:#d6b67344;border-width:2px}#loading{position:fixed;inset:0;display:grid;place-items:center;background:#07140f;color:#ddbf84;font-size:16px;letter-spacing:3px;z-index:50}#loading[hidden]{display:none}dialog{border:1px solid #cbb27588;background:#112019ed;border-radius:12px;padding:28px;width:min(76vw,850px);max-height:88vh;overflow:auto;color:#ddc798;box-shadow:0 30px 150px #000b;animation:reveal .4s ease-out}dialog::backdrop{background:#020b08d9;backdrop-filter:blur(10px)}#close-photo{position:absolute;top:7px;right:9px;border:0;background:transparent;font-size:26px;padding:0 6px;z-index:1}.photo-frame{padding:7px;border:1px solid #b99a60;background:#0a150f}.photo-frame img{display:block;max-height:60vh;max-width:100%;width:auto;height:auto;margin:auto;object-fit:contain}.photo-caption{display:flex;justify-content:space-between;gap:15px;margin:17px 0;font-size:13px}.photo-caption span+span{font-size:11px;color:#a3ad97}.photo-nav{display:flex;gap:20px;justify-content:center;align-items:center;font-size:12px}.photo-nav button{font-size:12px}@keyframes reveal{from{opacity:0;transform:scale(.7) translateY(35px)}to{opacity:1;transform:none}}
+@media(max-width:1100px){.intro{left:4%;top:23%}h1{font-size:36px}.control-panel{right:20px;width:250px}.scene-caption{left:46%}.topbar{left:25px;right:25px}.intro p{font-size:12px}}@media(max-width:760px){.topbar{top:20px;left:20px;right:20px}.brand>span{font-size:16px}.privacy{display:none}.intro{top:115px;left:23px}.edition{font-size:8px}h1{font-size:27px;margin:12px 0;letter-spacing:3px}.intro p{display:none}.upload-button{padding:10px 12px;font-size:12px}#photo-status{font-size:10px;max-width:150px}.control-panel{top:auto;bottom:160px;right:15px;width:205px;padding:13px;max-height:40vh}.gesture-guide{display:none}.panel-title{font-size:13px}.scene-caption{display:none}.shape-dock{bottom:57px}.shape-dock button{min-width:70px;padding:7px 10px}footer{left:16px;right:16px;bottom:13px}footer>span{display:none}footer>span:first-child{display:block;font-size:7px;letter-spacing:1px}dialog{width:94vw;padding:25px 15px}.photo-caption{display:block}.photo-caption span{display:block;margin-top:8px}}@media(prefers-reduced-motion:reduce){dialog{animation:none}}
+
+.photo-frame{transition:transform .18s ease-out}.gold-trace{position:absolute;pointer-events:none;width:10px;height:10px;border-radius:50%;background:#ffecc5;box-shadow:0 0 14px 4px #d5ad75aa;animation:trace .7s ease-out forwards}@keyframes trace{to{opacity:0;transform:translateY(16px) scale(.15)}}
+
+.input-help p{font-size:12px;line-height:1.65;color:#bac3b6}
+.input-help{margin-bottom:14px}
+
+#photo-dialog{animation:none}#photo-dialog::backdrop{background:#020b0852;backdrop-filter:none}
+
+.photo-flight-trail{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:transparent;pointer-events:none;overflow:hidden}
+.photo-flight-trail i{position:absolute;width:9px;height:9px;background:#fff4d8;box-shadow:0 0 13px 4px #ffc77195;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:photo-spark .44s ease-out both}
+.photo-flight-trail i:nth-child(even){width:6px;height:6px;animation-duration:.34s}
+@keyframes photo-spark{from{opacity:1;transform:translate(-50%,-50%) scale(1.5)}to{opacity:0;transform:translate(-50%,12px) scale(.25) rotate(55deg)}}
+
+.photo-flight-trail i{width:5px;height:5px;animation:photo-stardust var(--life,.65s) ease-out both;box-shadow:0 0 12px 3px #ffc77185}
+.photo-flight-trail i:nth-child(even){width:3px;height:3px;animation-duration:var(--life,.65s)}
+.photo-flight-trail i.bright{width:11px;height:11px;background:#fff8e3}
+@keyframes photo-stardust{from{opacity:1;transform:translate(-50%,-50%) scale(1.25)}to{opacity:0;transform:translate(calc(-50% + var(--dx,0px)),calc(-50% + var(--dy,20px))) scale(.08) rotate(70deg)}}
+.photo-arrival-ring{position:absolute;width:150px;height:150px;border:1px solid #ffe4a6;border-radius:50%;box-shadow:0 0 24px #ffcb6870,inset 0 0 18px #ffcb6830;animation:photo-arrival .85s ease-out both}
+@keyframes photo-arrival{from{opacity:.8;transform:translate(-50%,-50%) scale(.12)}to{opacity:0;transform:translate(-50%,-50%) scale(2)}}
+@media(prefers-reduced-motion:reduce){.photo-flight-trail{display:none}}
+
+
+.lighting-settings summary{color:#efd19a}
+.lighting-form{display:grid;gap:10px;margin-top:12px;font-size:12px;color:#d9ddcd}
+.lighting-form label[for]{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.lighting-form output{color:#ebcd8f;font-variant-numeric:tabular-nums}
+.lighting-form input[type=range]{display:block;margin:5px 0 0}
+.lighting-form select{font-size:12px;padding:5px 8px}
+.lighting-toggles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 4px;margin:0;padding:8px 0 0;border:0;border-top:1px solid #77856633}
+.lighting-toggles legend{padding:0 4px 0 0;color:#a6b29d}
+.lighting-toggles label{display:flex;align-items:center;gap:4px}
+.lighting-form button{justify-self:start;font-size:11px;padding:6px 9px}
+
+@media(min-width:761px){
+ #photo-shortcuts{max-height:90px;overflow-y:auto;scrollbar-width:thin}
+}
+
+@media(max-width:760px){
+ #photo-shortcuts{max-width:min(40vw,190px);flex-wrap:nowrap;overflow-x:auto;padding:4px 2px;scrollbar-width:thin}
+ #photo-shortcuts button{flex:none}
+}
+
+.photo-frame{position:relative}
+#photo-dialog::backdrop{background:#020b08a8;backdrop-filter:blur(4px)}
+.photo-glass{
+ position:absolute;inset:-1px;padding:4px;opacity:0;pointer-events:none;border-radius:4px;
+ background:linear-gradient(108deg,transparent 28%,#d6a75d 40%,#fff3ce 49%,#fffbf1 51%,#b5dbf5 54%,transparent 70%);
+ background-size:235% 100%;
+ mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+ mask-composite:exclude;
+}
+
+.control-panel{
+ top:84px;right:40px;bottom:auto;width:auto;max-width:calc(100vw - 32px);
+ max-height:none;padding:0;border:0;background:none;backdrop-filter:none;overflow:visible;z-index:3;
+}
+.panel-actions{display:flex;justify-content:flex-end;gap:8px}
+.panel-actions button{min-height:38px;padding:8px 15px;border-radius:20px;background:#0d1d16ed}
+.panel-actions #start,.panel-actions #stop{background:#dfc18b;color:#18261c}
+.panel-actions #stop:disabled,.panel-actions:has(#stop:not(:disabled)) #start{display:none}
+.panel-actions [aria-expanded=true]{border-color:#c5a66e;color:#f2d598}
+#connection{text-align:right;margin:7px 5px;color:#cfccb1;font-size:12px}
+.control-panel:has(#stop:disabled) #connection{display:none}
+#settings-drawer,#gesture-guide{
+ width:min(286px,calc(100vw - 32px));max-height:calc(100dvh - 218px);overflow-y:auto;
+ margin-top:9px;padding:4px 16px 16px;background:#0d1e16f5;border:1px solid #82785165;
+ border-radius:12px;backdrop-filter:blur(14px);scrollbar-width:thin;
+}
+#photo-order-list{list-style:none;margin:0;padding:0}
+#photo-order-list li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:8px;padding:5px 0;border-top:1px solid #77856633}
+#photo-order-list img{width:34px;height:34px;object-fit:cover;border-radius:5px}
+#photo-order-list span{font-size:12px;overflow-wrap:anywhere}
+#photo-order-list select{width:auto;margin:0;padding:5px 3px;font-size:12px}
+#gesture-guide{width:min(306px,calc(100vw - 32px));padding:3px 16px 12px;overscroll-behavior:contain}
+#gesture-guide dl{margin:0}
+#gesture-guide dt{padding-top:10px;color:#efd19a;font-size:13px;font-weight:600}
+#gesture-guide dd{margin:3px 0 0;padding-bottom:9px;color:#c5cec4;font-size:12px;line-height:1.65;border-bottom:1px solid #77856633}
+#gesture-guide p{margin:10px 0 0;color:#aab8a6;font-size:12px;line-height:1.65}
+.topbar,.intro,.control-panel,.shape-dock,.scene-caption,footer{transition:opacity .4s ease}
+body:has(#photo-dialog[open]) :is(.topbar,.intro,.control-panel,.shape-dock,.scene-caption,footer,#hand-cursor){opacity:0;pointer-events:none}
+#photo-dialog{
+ width:fit-content;max-width:min(84vw,850px);padding:0;overflow:visible;
+ border:0;background:transparent;box-shadow:none;
+}
+#photo-dialog::backdrop{background:radial-gradient(ellipse at center,#06120b45,#020a076e);backdrop-filter:none}
+#photo-dialog .photo-frame{padding:4px;background:#102017;border:1px solid #c9aa7080;border-radius:5px;box-shadow:0 15px 65px #0007}
+#large-photo{max-height:66dvh;border-radius:2px}
+#photo-dialog .photo-caption{justify-content:center;display:flex;margin:12px 0 0;font-family:Georgia,SimSun,serif;color:#f4dfb8;text-shadow:0 1px 5px #000}
+#photo-title{max-width:100%;overflow-wrap:anywhere;text-align:center}
+#photo-dialog .photo-nav{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding:8px;white-space:nowrap}
+#photo-dialog #close-photo{background:#0b1914cc;border-radius:50%;width:36px;height:36px;font-size:21px}
+#photo-dialog .photo-nav,#photo-dialog #close-photo{opacity:0;transition:opacity .2s}
+#photo-dialog:hover :is(.photo-nav,#close-photo),#photo-dialog:has(:focus-visible) :is(.photo-nav,#close-photo){opacity:1}
+@media(hover:none){#photo-dialog .photo-nav,#photo-dialog #close-photo{opacity:1}}
+@media(max-width:760px){
+ .control-panel{top:78px;right:16px}
+ .panel-actions button{font-size:12px;min-height:34px;padding:6px 11px}
+ #settings-drawer,#gesture-guide{max-height:calc(100dvh - 195px)}
+ #photo-dialog{max-width:92vw}
+}
+@media(prefers-reduced-motion:reduce){
+ .topbar,.intro,.control-panel,.shape-dock,.scene-caption,footer,#photo-dialog .photo-nav,#photo-dialog #close-photo{transition:none}
+}
+
+/* Physical Christmas gallery frame matching rendered video */
+#photo-dialog{
+ max-width:min(84vw,860px);padding:0;overflow:visible;
+ border:0;background:transparent;box-shadow:none;
+}
+#photo-dialog .photo-frame{
+ position:relative;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;line-height:0;
+}
+#large-photo{
+ position:relative;z-index:1;display:block;
+ max-height:64dvh;max-width:min(76vw,800px);width:auto;height:auto;margin:0;border-radius:0;object-fit:contain;
+}
+.christmas-frame-canvas{
+ position:absolute;pointer-events:none;z-index:2;
+}
+#photo-dialog #close-photo{
+ top:calc(2.5px * var(--frame-scale,1));right:calc(2.5px * var(--frame-scale,1));
+ width:calc(37px * var(--frame-scale,1));height:calc(37px * var(--frame-scale,1));
+ padding:0;border:0;border-radius:50%;background:transparent;color:transparent;font-size:0;
+ z-index:3;opacity:1;transition:box-shadow .2s,background-color .2s;
+}
+#photo-dialog #close-photo:hover,#photo-dialog #close-photo:focus-visible{
+ background:rgba(255,241,201,.14);
+ box-shadow:0 0 14px rgba(255,241,201,.78);
+}
+#photo-dialog .photo-caption{
+ margin:calc(var(--frame-bottom-offset,47px) + 14px) 0 0;
+}
+#photo-dialog .photo-nav{
+ margin-top:4px;
+}
+@media(max-width:760px){
+ #large-photo{max-height:54dvh;max-width:78vw}
+}
+
+/* Highlight all collapsible settings headers like 光效设置 with clickable affordances */
+.camera-controls{display:grid;gap:8px;margin:12px 0;color:#d4c8ab;font-size:12px}
+#camera-inset{
+ position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(62px,env(safe-area-inset-bottom));
+ width:min(var(--camera-width,200px),42vw,55vh);z-index:2;overflow:hidden;
+ border:1px solid #bba27388;border-radius:10px;background:#101a14;box-shadow:0 4px 18px #0005;
+}
+#camera-inset video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;transform:scaleX(-1)}
+#camera-inset canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scaleX(-1);pointer-events:none}
+#hide-camera{position:absolute;right:5px;top:5px;padding:4px 7px;font-size:11px;background:#0b1812dc}
+#creator-credit{display:block;margin-top:3px;font-size:11px;letter-spacing:.3px;color:#a6b3a3;opacity:.55;text-wrap:balance}
+html:fullscreen :is(.topbar,.intro,.control-panel,.scene-caption,.shape-dock,footer,#camera-inset,#hand-cursor),
+html:fullscreen #photo-dialog :is(.photo-caption,.photo-nav,#close-photo){display:none}
+@media(max-width:1150px){
+ #camera-inset{bottom:148px;right:16px}
+}
+@media(max-width:760px){
+ #camera-inset{width:min(var(--camera-width,200px),calc(var(--camera-width,200px)*.45 + 12vw),55vh)}
+ footer .footer-tagline{display:none}
+ #creator-credit{font-size:10px}
+}
+@media(max-width:400px){
+ .shape-dock{width:calc(100% - 16px);gap:2px}
+ .shape-dock button{flex:1 1 0;min-width:0;padding:7px 1px;white-space:nowrap}
+}
+#settings-drawer details > summary{
+ color:#efd19a;align-items:center;gap:6px;padding:3px 4px;margin:-3px -4px;
+ border-radius:6px;transition:color .18s,background-color .18s;
+}
+#settings-drawer details > summary:hover{
+ color:#fff0c9;background:rgba(239,209,154,.10);
+}
+#settings-drawer details > summary::after{
+ content:'▸';color:#efd19a;font-size:11px;opacity:.85;transition:transform .18s ease;
+}
+#settings-drawer details[open] > summary::after{
+ transform:rotate(90deg);
+}
+#settings-drawer #gesture{
+ margin-left:auto;margin-right:4px;
+}
+@media(prefers-reduced-motion:reduce){
+ #settings-drawer details > summary,#settings-drawer details > summary::after{transition:none}
+}
+
+/* 2026-12-09：隐藏示例照片提示、照片缩略图条与页脚署名 */
+#photo-status{display:none!important}
+#photo-shortcuts{display:none!important}
+.footer-tagline{display:none!important}
+#creator-credit{display:none!important}
+
+/* ===== 雪夜银金主题（参考图定制） ===== */
+:root{background:#050b18 !important;color:#e9eef8 !important}
+body{background:#050b18 !important}
+#loading{background:#050b18 !important;color:#ecd9ad !important}
+.intro h1{text-shadow:0 2px 28px #02060f !important}
+.intro p{color:#b9c6dc !important}
+.edition{color:#c9b483 !important}
+.brand{color:#ecd9ad !important}
+.brand small{color:#9fb0cc !important}
+.top-actions .privacy{color:#9fb0cc !important}
+.scene-caption span{color:#9fb0cc !important}
+.scene-caption strong{color:#e7edf8 !important}
+.control-panel{background:linear-gradient(135deg,#0e1c33f2,#081224f2) !important;border-color:#8fa6c933 !important}
+.panel-title{color:#ecd9ad !important}
+#connection{color:#aebcd6 !important}
+.control-panel button,.camera-row button,.shape-dock button,footer button,footer select,
+.camera-row select,.lighting-form select{background:#101f38e8 !important;border-color:#8fa6c944 !important;color:#dce6f5 !important}
+.control-panel button:hover,.camera-row button:hover,.shape-dock button:hover,footer button:hover{background:#18304f !important;border-color:#e3c48988 !important}
+.camera-row #start{background:#e3c489 !important;color:#16233c !important;border-color:#f0dcae !important}
+.shape-dock{background:#0a1528ed !important;border-color:#8fa6c933 !important}
+.shape-dock button{color:#aebcd6 !important}
+.shape-dock button.selected{background:#e3c48922 !important;border-color:#e3c48966 !important;color:#f4e3bd !important}
+footer{color:#8fa0bd !important}
+footer>span:first-child{color:#7e90b0 !important}
+dialog{background:#0c1830f5 !important;border-color:#c9b48366 !important;color:#e6ecf7 !important}
+dialog::backdrop{background:#02060fd9 !important}
+#photo-shortcuts button{background:#101f38 !important;border-color:#c9b48366 !important}
+.preview{background:#060d1c !important}
+.gesture-guide>div.active{background:#e3c48922 !important;box-shadow:inset 2px 0 #e3c489 !important}
+.gesture-guide b{color:#ecd9ad !important}
+.gesture-guide span{color:#d3ddf0 !important}
+.gesture-guide small{color:#9fb0cc !important}
+#status{color:#aebcd6 !important}
+summary{color:#cdd9ee !important}
+.lighting-form output{color:#ecd9ad !important}
+input[type=range]{accent-color:#e3c489 !important}
+#hand-cursor{border-color:#f0dcae !important;box-shadow:0 0 22px #e3c48955 !important}
+#hand-cursor span{background:#f4e3bd !important}
+
+/* ===== 2026-12-10：设置/手势/摄像头等全部窗口控件深蓝化补全 ===== */
+:root{color-scheme:dark !important}
+#settings-drawer,#gesture-guide{
+  background:linear-gradient(160deg,#0e1c33f7 0%,#081224f7 100%) !important;
+  border:1px solid #8fa6c933 !important;
+  box-shadow:0 18px 60px #000a !important;
+  color:#dce6f5 !important;
+}
+#settings-drawer details,#gesture-guide details{border-top:1px solid #8fa6c926 !important}
+#settings-drawer details>summary:hover{background:#8fa6c91a !important;color:#f4e3bd !important}
+#settings-drawer details>summary::after{color:#e3c489 !important}
+#photo-order-list li{border-top:1px solid #8fa6c926 !important}
+.lighting-toggles{border-top:1px solid #8fa6c926 !important}
+.lighting-toggles legend,.lighting-form label[for],.lighting-form,.input-help p,
+#status,#connection,#device,.diagnostics,#placeholder,.camera-controls,
+#gesture-guide p,#gesture-guide dd,#gesture-guide dt{color:#b9c6dc !important}
+#gesture-guide dt{color:#ecd9ad !important}
+#gesture-guide dd{border-bottom:1px solid #8fa6c926 !important}
+.lighting-form output{color:#ecd9ad !important}
+#camera-inset{background:#0a1528 !important;border:1px solid #8fa6c944 !important;box-shadow:0 8px 28px #0008 !important}
+#hide-camera{background:#0a1528e6 !important;color:#dce6f5 !important;border-color:#8fa6c944 !important}
+.photo-frame,#photo-dialog .photo-frame{background:#0a1528 !important;border-color:#8fa6c944 !important}
+/* 所有下拉框（含照片顺序等）与原生选项 */
+select,#settings-drawer select,#photo-order-list select{
+  background:#101f38 !important;color:#dce6f5 !important;border:1px solid #8fa6c944 !important;
+}
+select option{background:#0c1830 !important;color:#e6ecf7 !important}
+select option:checked,select option:hover{background:#18304f !important;color:#f4e3bd !important}
+/* 滑块：深蓝轨道 + 金色滑块 */
+input[type=range]{accent-color:#e3c489 !important}
+input[type=range]::-webkit-slider-runnable-track{background:#24365a !important;border-radius:6px;height:4px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:15px;height:15px;margin-top:-5.5px;border-radius:50%;background:#f0dcae !important;border:2px solid #e3c489 !important;box-shadow:0 0 10px #e3c48966;cursor:pointer}
+input[type=range]::-moz-range-track{background:#24365a !important;border-radius:6px;height:4px}
+input[type=range]::-moz-range-thumb{width:13px;height:13px;border-radius:50%;background:#f0dcae !important;border:2px solid #e3c489 !important;cursor:pointer}
+/* 复选/单选保持金色勾选 */
+input[type=checkbox],input[type=radio]{accent-color:#e3c489 !important}
+/* 抽屉/弹窗滚动条 */
+#settings-drawer::-webkit-scrollbar,#gesture-guide::-webkit-scrollbar,dialog::-webkit-scrollbar{width:8px}
+#settings-drawer::-webkit-scrollbar-thumb,#gesture-guide::-webkit-scrollbar-thumb,dialog::-webkit-scrollbar-thumb{background:#2a3c60;border-radius:8px}
+#settings-drawer::-webkit-scrollbar-track,#gesture-guide::-webkit-scrollbar-track,dialog::-webkit-scrollbar-track{background:transparent}
+/* 面板内按钮统一深蓝（兜底，覆盖绿色基类） */
+#settings-drawer button,#gesture-guide button,.camera-controls button{
+  background:#101f38e8 !important;border-color:#8fa6c944 !important;color:#dce6f5 !important;
+}
+#settings-drawer button:hover,#gesture-guide button:hover,.camera-controls button:hover{
+  background:#18304f !important;border-color:#e3c48988 !important;
+}
+#settings-drawer .camera-row #start,#settings-drawer #start{background:#e3c489 !important;color:#16233c !important;border-color:#f0dcae !important}
+
+/* ===== 2026-12-10：Merry Christmas 花体灯牌字 ===== */
+.greeting-en{
+  display:block;
+  font-family:'Dancing Script','Great Vibes','Allura',cursive !important;
+  font-weight:700 !important;
+  font-size:clamp(50px,5.1vw,84px) !important;
+  line-height:1.06 !important;
+  letter-spacing:0 !important;
+  margin:0 0 6px !important;
+  background-image:
+    radial-gradient(circle at 50% 50%,
+      #ffffff 0 0.026em,
+      rgba(255,244,214,1) 0.038em,
+      rgba(255,214,138,.85) 0.058em,
+      rgba(255,180,80,.28) 0.082em,
+      rgba(255,170,60,0) 0.11em),
+    linear-gradient(180deg,rgba(255,240,205,.34) 0%,rgba(255,208,128,.22) 48%,rgba(246,190,104,.16) 100%);
+  background-size:0.155em 0.155em,100% 100%;
+  background-position:0 0,0 0;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent !important;
+  -webkit-text-fill-color:transparent !important;
+  text-shadow:
+    0 0 0.045em rgba(255,232,180,.9),
+    0 0 0.13em rgba(255,196,104,.5),
+    0 0 0.32em rgba(255,160,60,.28),
+    0 0 0.6em rgba(255,140,40,.14) !important;
+  animation:bulbFlicker 5.2s ease-in-out infinite;
+  filter:none !important;
+}
+@keyframes bulbFlicker{
+  0%,94%,98%,100%{opacity:1}
+  95%{opacity:.86}
+  96%{opacity:1}
+  97%{opacity:.92}
+}
+.greeting-sub{
+  display:block;
+  font-family:Georgia,'Songti SC','SimSun',serif !important;
+  font-weight:400;
+  font-size:.6em;
+  letter-spacing:10px;
+  color:#ecd9ad;
+  margin-top:12px;
+  text-shadow:0 2px 22px #02060f;
+}
+@media(max-width:760px){
+  .greeting-en{font-size:clamp(40px,12vw,58px) !important;line-height:1.08 !important}
+}
+
+/* ===== 2026-12-10 蓝色主题：所有金黄点缀统一为蓝；标题还原普通衬线文字 ===== */
+:root{
+  --blue-head:#d4e0f7;
+  --blue-body:#b9c6dc;
+  --blue-muted:#93a8cf;
+  --blue-accent:#6ea2ff;
+  --blue-accent-2:#4f86f7;
+  --blue-fill:#2f63d8;
+  --blue-line:rgba(125,170,255,.45);
+}
+body{background:#050b18 !important;color:#dce6f5 !important}
+#loading{background:#050b18 !important;color:#cdd9f2 !important}
+:focus-visible{outline-color:#6ea2ff !important}
+
+/* 顶部品牌 */
+.brand{color:#d4e0f7 !important}
+.brand small{color:#93a8cf !important}
+.top-actions .privacy{color:#93a8cf !important}
+
+/* 眉题 */
+.edition{color:#93a8cf !important}
+
+/* 主标题：还原原来的 Georgia 衬线普通文字（停用灯牌/点阵） */
+.intro h1{text-shadow:0 2px 28px #02060f !important}
+.greeting-en{
+  display:block !important;
+  font-family:Georgia,'Times New Roman','Songti SC','SimSun',serif !important;
+  font-weight:400 !important;
+  font-size:clamp(36px,4.2vw,64px) !important;
+  line-height:1.28 !important;
+  letter-spacing:3px !important;
+  margin:0 0 12px !important;
+  background:none !important;
+  background-image:none !important;
+  -webkit-background-clip:border-box !important;
+  background-clip:border-box !important;
+  color:#d4e0f7 !important;
+  -webkit-text-fill-color:#d4e0f7 !important;
+  text-shadow:0 2px 26px rgba(56,104,214,.35) !important;
+  animation:none !important;
+  filter:none !important;
+}
+.greeting-sub{
+  display:block !important;
+  font-family:Georgia,'Songti SC','SimSun',serif !important;
+  font-weight:400 !important;
+  font-size:.58em !important;
+  letter-spacing:10px !important;
+  color:#b9c6dc !important;
+  margin-top:12px !important;
+  text-shadow:0 2px 22px #02060f !important;
+}
+@media(max-width:760px){
+  .greeting-en{font-size:clamp(30px,9vw,44px) !important;letter-spacing:1px !important;line-height:1.32 !important}
+  .greeting-sub{font-size:.52em !important;letter-spacing:5px !important;margin-top:8px !important}
+}
+
+/* 说明文字（含手机端，避免被旧规则隐藏） */
+.intro p{display:block !important;color:#b9c6dc !important;line-height:2 !important;margin-bottom:26px !important}
+@media(max-width:760px){
+  .intro p{display:block !important;font-size:12px !important;line-height:1.9 !important;margin-bottom:16px !important}
+}
+
+/* 主行动按钮：放入我的照片 / 开启手势 */
+.upload-button{
+  background:linear-gradient(135deg,#4f86f7,#2f63d8) !important;
+  color:#ffffff !important;
+  border:1px solid #7fb0ff !important;
+  box-shadow:0 10px 26px rgba(47,99,216,.38) !important;
+}
+.upload-button:hover{
+  background:linear-gradient(135deg,#6296ff,#3a70e6) !important;
+  border-color:#a9c8ff !important;
+}
+.camera-row #start,#settings-drawer .camera-row #start,#settings-drawer #start,.panel-actions #start{
+  background:linear-gradient(135deg,#4f86f7,#2f63d8) !important;
+  color:#ffffff !important;
+  border-color:#7fb0ff !important;
+}
+.panel-actions [aria-expanded="true"]{
+  background:#18304f !important;
+  border-color:#6ea2ff !important;
+  color:#e2ecff !important;
+}
+
+/* 全屏欣赏 */
+#fullscreen{
+  color:#cdd9f2 !important;
+  background:rgba(20,38,72,.5) !important;
+  border:1px solid rgba(125,170,255,.5) !important;
+}
+#fullscreen:hover{background:#18304f !important;border-color:#6ea2ff !important;color:#ffffff !important}
+
+/* 底部场景说明 */
+.scene-caption span{color:#93a8cf !important}
+.scene-caption strong{color:#dce6f5 !important}
+
+/* 面板标题、正文、输出、折叠标题 */
+.panel-title,#gesture,#gesture-guide dt,.lighting-form output,.lighting-settings summary{color:#d4e0f7 !important}
+.gesture-guide b{color:#d4e0f7 !important}
+.gesture-guide dd,.gesture-guide span{color:#b9c6dc !important}
+.gesture-guide small{color:#93a8cf !important}
+#status,#connection,#device,.diagnostics,.camera-controls,.lighting-form label,.lighting-form,
+.subtle,#photo-status{color:#b9c6dc !important}
+summary{color:#cdd9f2 !important}
+
+/* 通用按钮 hover 蓝边 */
+.control-panel button:hover,.camera-row button:hover,.shape-dock button:hover,footer button:hover,
+#settings-drawer button:hover,#gesture-guide button:hover,.camera-controls button:hover{
+  background:#18304f !important;
+  border-color:rgba(110,162,255,.55) !important;
+  color:#eaf1ff !important;
+}
+#settings-drawer details>summary:hover{background:rgba(110,162,255,.12) !important;color:#eaf1ff !important}
+#settings-drawer details>summary::after{color:#6ea2ff !important}
+select option:checked,select option:hover{background:#1d3a6e !important;color:#eaf1ff !important}
+
+/* 形态切换 dock 选中态 */
+.shape-dock button.selected{
+  background:rgba(91,147,255,.20) !important;
+  border-color:rgba(125,170,255,.6) !important;
+  color:#e2ecff !important;
+  box-shadow:inset 0 0 18px rgba(80,140,255,.22) !important;
+}
+
+/* 手势指南激活项 */
+.gesture-guide>div.active{
+  background:rgba(91,147,255,.18) !important;
+  box-shadow:inset 2px 0 #6ea2ff !important;
+}
+
+/* 滑块 / 复选 / 单选 */
+input[type=range]{accent-color:#5b93ff !important}
+input[type=range]::-webkit-slider-thumb{
+  background:#cfe0ff !important;
+  border:2px solid #5b93ff !important;
+  box-shadow:0 0 10px rgba(91,147,255,.6) !important;
+}
+input[type=range]::-moz-range-thumb{background:#cfe0ff !important;border:2px solid #5b93ff !important}
+input[type=checkbox],input[type=radio]{accent-color:#5b93ff !important}
+
+/* 手势光标 */
+#hand-cursor{border-color:#9fc0ff !important;box-shadow:0 0 22px rgba(91,147,255,.5) !important}
+#hand-cursor span{background:#cfe0ff !important}
+
+/* 弹窗 / 照片框 */
+dialog{border-color:rgba(125,170,255,.4) !important;color:#e6ecf7 !important}
+.photo-frame,#photo-dialog .photo-frame{border-color:rgba(125,170,255,.4) !important}
+#photo-dialog .photo-caption{color:#dce9ff !important}
+#photo-shortcuts button{border-color:rgba(125,170,255,.4) !important}
+
+/* 照片到达的金色粒子/光环一并转蓝 */
+.gold-trace{background:#dce9ff !important;box-shadow:0 0 14px 4px rgba(91,147,255,.6) !important}
+.photo-flight-trail i{background:#eaf1ff !important;box-shadow:0 0 13px 4px rgba(91,147,255,.55) !important}
+.photo-flight-trail i.bright{background:#ffffff !important}
+.photo-arrival-ring{
+  border-color:#9fc0ff !important;
+  box-shadow:0 0 24px rgba(91,147,255,.5),inset 0 0 18px rgba(91,147,255,.25) !important;
+}
+
+/* 底部页脚 */
+footer{color:#8fa0bd !important}
+footer>span:first-child{color:#7e90b0 !important}
+
+/* ===== 2026-12-10 氛围：树顶光束 + 四周轻暗角（不压 UI） ===== */
+#scene{isolation:isolate}
+#scene::before{
+  content:"";position:absolute;left:50%;top:-8%;width:84vw;height:96vh;
+  transform:translateX(-50%);pointer-events:none;z-index:2;
+  background:
+    radial-gradient(ellipse 9% 20% at 50% 5%,rgba(226,240,255,.26),rgba(200,226,255,.06) 55%,transparent 72%),
+    radial-gradient(ellipse 18% 32% at 50% 24%,rgba(206,228,255,.15),transparent 70%),
+    radial-gradient(ellipse 30% 42% at 50% 48%,rgba(186,216,255,.085),transparent 72%),
+    radial-gradient(ellipse 44% 52% at 50% 72%,rgba(170,205,255,.045),transparent 74%);
+  filter:blur(10px);mix-blend-mode:screen;
+}
+#scene::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
+  background:radial-gradient(ellipse 78% 72% at 50% 46%,transparent 52%,rgba(3,7,18,.30) 82%,rgba(2,5,14,.52) 100%);
+}
+@media (max-width:760px){
+  #scene::before{width:100vw;height:84vh;top:-6%;filter:blur(8px)}
+}
+
+/* ===== 2026-12-10 底部形态按钮：胶囊形 + 图标左文字右横向排列 ===== */
+.shape-dock{border-radius:999px !important;padding:5px !important;gap:4px !important}
+.shape-dock button{
+  border-radius:999px !important;
+  display:inline-flex !important;align-items:center;justify-content:center;
+  flex-direction:row !important;gap:7px !important;
+  min-width:0 !important;padding:8px 16px !important;
+  line-height:1 !important;white-space:nowrap;
+}
+.shape-dock button>span{
+  display:inline-flex !important;align-items:center;justify-content:center;
+  font-size:17px !important;line-height:1 !important;margin:0 !important;
+  flex:0 0 auto;
+}
+@media (max-width:760px){
+  .shape-dock{padding:4px !important;gap:3px !important}
+  .shape-dock button{border-radius:999px !important;gap:5px !important;padding:7px 10px !important;font-size:12px !important}
+  .shape-dock button>span{font-size:15px !important}
+}
+@media (max-width:400px){
+  .shape-dock{gap:2px !important}
+  .shape-dock button{gap:4px !important;padding:7px 5px !important;font-size:11px !important}
+  .shape-dock button>span{font-size:14px !important}
+}
+@media (max-width:360px){
+  .shape-dock button{gap:3px !important;padding:7px 3px !important;font-size:10.5px !important}
+  .shape-dock button>span{font-size:13px !important}
+}
+
+/* ===== 2026-12-10 “开启手势”激活/点击色对齐圣诞树选中态（柔和蓝，不要亮蓝渐变） ===== */
+.camera-row #start,
+#settings-drawer .camera-row #start,
+#settings-drawer #start,
+.panel-actions #start{
+  background:rgba(91,147,255,.20) !important;
+  color:#e2ecff !important;
+  border:1px solid rgba(125,170,255,.60) !important;
+  box-shadow:inset 0 0 18px rgba(80,140,255,.22) !important;
+}
+.camera-row #start:hover,
+#settings-drawer .camera-row #start:hover,
+#settings-drawer #start:hover,
+.panel-actions #start:hover{
+  background:rgba(91,147,255,.30) !important;
+  border-color:rgba(150,190,255,.75) !important;
+}
+.camera-row #start:active,
+.panel-actions #start:active{
+  background:rgba(91,147,255,.34) !important;
+}
+.panel-actions [aria-expanded="true"]{
+  background:rgba(91,147,255,.20) !important;
+  border-color:rgba(125,170,255,.60) !important;
+  color:#e2ecff !important;
+  box-shadow:inset 0 0 18px rgba(80,140,255,.22) !important;
+}
+
+/* ===== 2026-12-10 照片查看弹窗：上一张/下一张/关闭 蓝色主题 ===== */
+#previous-photo,#next-photo{
+  background:#101f38e8 !important;
+  border:1px solid rgba(125,170,255,.40) !important;
+  color:#dce6f5 !important;
+  border-radius:12px !important;
+  padding:9px 24px !important;
+  font-size:14px !important;
+}
+#previous-photo:hover:not(:disabled),#next-photo:hover:not(:disabled){
+  background:#18304f !important;
+  border-color:rgba(125,170,255,.72) !important;
+  color:#eaf1ff !important;
+}
+#previous-photo:disabled,#next-photo:disabled{opacity:.4 !important;cursor:default}
+#photo-index{color:#cdd9f2 !important;letter-spacing:2px}
+#close-photo{
+  background:rgba(16,31,56,.85) !important;
+  color:#dce6f5 !important;
+  border:1px solid rgba(125,170,255,.35) !important;
+}
+#close-photo:hover{background:#18304f !important;color:#ffffff !important;border-color:rgba(125,170,255,.7) !important}
+
+/* ===== 2026-12-10 手机离线版：安全区 / 防双击缩放 / 触摸体验 ===== */
+html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+body{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
+#scene{touch-action:none}
+@media (max-width:760px){
+  .topbar{padding-top:env(safe-area-inset-top)}
+  .shape-dock{bottom:calc(14px + env(safe-area-inset-bottom))}
+  footer{bottom:calc(8px + env(safe-area-inset-bottom))}
+  .intro{top:calc(104px + env(safe-area-inset-top))}
+  .control-panel{bottom:calc(150px + env(safe-area-inset-bottom))}
+  dialog{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+}
+@media (max-width:400px){
+  .intro{top:calc(96px + env(safe-area-inset-top))}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fkj-christmas-tree",
+  "version": "1.0.0",
+  "private": true,
+  "description": "方块江粉丝版 · 可离线打开的 3D 粒子圣诞树（手机/电脑）",
+  "scripts": {
+    "build": "node src/build.mjs && python3 src/assemble.py"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.5"
+  }
+}

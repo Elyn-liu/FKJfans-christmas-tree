@@ -1,0 +1,16 @@
+{
+  "theme": "classic",
+  "defaultShape": "tree",
+  "lighting": {
+    "photoCount": 7,
+    "treeBrightness": 92,
+    "glow": 94,
+    "twinkle": 100,
+    "greenery": "balanced",
+    "foreground": true,
+    "crystals": true,
+    "decorations": true
+  },
+  "photos": [],
+  "configVersion": "1796790392143"
+}
