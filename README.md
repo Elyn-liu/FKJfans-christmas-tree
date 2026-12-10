@@ -63,11 +63,10 @@ npm run build      # 打包并内联，输出仓库根目录 index.html
 FKJfans-christmas-tree/
 ├── index.html                    # 单文件离线版（GitHub Pages 入口）
 ├── 圣诞树-手机离线版.html         # 同文件，中文文件名方便粉丝识别
-├── fkj-christmas-tree-fanpack.zip# 粉丝分享包（HTML+教程+文案+技能包）
+├── fkj-christmas-tree-fanpack.zip# 粉丝分享包（HTML+教程+技能包）
 ├── docs/
 │   ├── preview.jpg               # 封面截图
-│   ├── 手机使用教程.md
-│   └── 分享文案.md
+│   └── 手机使用教程.md
 ├── prompts/
 │   └── 提示词合集.md
 ├── skill/fkj-christmas-tree/     # 豆包技能包

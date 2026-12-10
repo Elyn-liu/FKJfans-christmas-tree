@@ -186,7 +186,7 @@ html:fullscreen #photo-dialog :is(.photo-caption,.photo-nav,#close-photo){displa
  #settings-drawer details > summary,#settings-drawer details > summary::after{transition:none}
 }
 
-/* 2026-12-09：隐藏示例照片提示、照片缩略图条与页脚署名 */
+/* 2026-12-09：隐藏示例照片提示与照片缩略图条 */
 #photo-status{display:none!important}
 #photo-shortcuts{display:none!important}
 .footer-tagline{display:none!important}
