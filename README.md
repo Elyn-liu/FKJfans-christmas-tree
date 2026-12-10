@@ -76,6 +76,7 @@ FKJfans-christmas-tree/
 ├── fkj-christmas-tree-fanpack.zip# 豆包技能包（仅 fkj-christmas-tree 技能目录）
 ├── vendor/mediapipe/             # 手势识别运行库（本地服务需要）
 ├── public/models/                # 手势模型 hand_landmarker.task
+├── hand-worker.bundle.js         # 手势识别 Worker（必须与 HTML 同目录）
 ├── start_server.py               # 一键本地服务（自动打开浏览器）
 ├── 启动圣诞树.command            # macOS 双击启动
 ├── docs/
