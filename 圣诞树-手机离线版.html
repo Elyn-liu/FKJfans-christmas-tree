@@ -6232,4 +6232,58 @@ void main() {
 })();
 
 </script>
+<style id="fkj-mobile-panel-v1">
+@media (max-width:760px){
+  #mobile-panel-show{
+    display:none; position:fixed; left:14px; top:calc(66px + env(safe-area-inset-top)); z-index:70;
+    padding:8px 18px; border-radius:999px; font-size:13px; letter-spacing:3px; line-height:1.4;
+    color:#f4e4bd; background:rgba(11,27,51,.94); border:1px solid rgba(227,196,137,.6);
+    box-shadow:0 8px 24px rgba(0,0,0,.5); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  }
+  body:not(.fkj-panel-open) #mobile-panel-show{display:inline-flex; align-items:center; gap:6px;}
+  .control-panel{display:none !important;}
+  body.fkj-panel-open .control-panel{
+    display:block !important; position:fixed !important;
+    left:10px !important; right:10px !important; top:auto !important;
+    bottom:calc(10px + env(safe-area-inset-bottom)) !important;
+    width:auto !important; max-width:none !important;
+    max-height:74dvh !important; overflow-y:auto !important; -webkit-overflow-scrolling:touch;
+    border-radius:18px !important; padding:14px 14px 16px !important; z-index:65;
+  }
+  #mobile-panel-close{display:none;}
+  body.fkj-panel-open #mobile-panel-close{display:inline-flex;}
+  .panel-actions{flex-wrap:wrap; justify-content:flex-end; gap:7px;}
+  .panel-actions #mobile-panel-close{
+    background:rgba(227,196,137,.18) !important; border-color:rgba(227,196,137,.55) !important; color:#f6e7c4 !important;
+  }
+}
+@media (min-width:761px){
+  #mobile-panel-show,#mobile-panel-close{display:none !important;}
+}
+</style>
+<script id="fkj-mobile-panel-v1">
+(function(){
+  function init(){
+    var panel=document.querySelector('.control-panel');
+    if(!panel || document.getElementById('mobile-panel-show')) return;
+    var show=document.createElement('button');
+    show.id='mobile-panel-show'; show.type='button'; show.textContent='显示';
+    var close=document.createElement('button');
+    close.id='mobile-panel-close'; close.type='button'; close.textContent='关闭';
+    document.body.appendChild(show);
+    var actions=panel.querySelector('.panel-actions');
+    if(actions){ actions.appendChild(close); } else { panel.appendChild(close); }
+    function openPanel(){ document.body.classList.add('fkj-panel-open'); }
+    function shutPanel(){ document.body.classList.remove('fkj-panel-open'); }
+    show.addEventListener('click',openPanel);
+    close.addEventListener('click',shutPanel);
+    window.addEventListener('resize',function(){
+      if(window.innerWidth>760) document.body.classList.remove('fkj-panel-open');
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script>
+
 </body></html>
