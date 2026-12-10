@@ -4,7 +4,7 @@
 
 不用联网、不用装 App，把 HTML 发到手机，用浏览器打开就能玩。
 
-[**下载粉丝分享包 ZIP**](https://github.com/Elyn-liu/FKJfans-christmas-tree/raw/main/fkj-christmas-tree-fanpack.zip) · [在线体验（开启 GitHub Pages 后）](https://elyn-liu.github.io/FKJfans-christmas-tree/)
+[**下载豆包技能包 ZIP**](https://github.com/Elyn-liu/FKJfans-christmas-tree/raw/main/fkj-christmas-tree-fanpack.zip)（解压后把 `fkj-christmas-tree` 文件夹导入豆包 / Agent） · [在线体验（开启 GitHub Pages 后）](https://elyn-liu.github.io/FKJfans-christmas-tree/)
 
 ![方块江粉丝版粒子圣诞树](docs/preview.jpg)
 
@@ -63,7 +63,7 @@ npm run build      # 打包并内联，输出仓库根目录 index.html
 FKJfans-christmas-tree/
 ├── index.html                    # 单文件离线版（GitHub Pages 入口）
 ├── 圣诞树-手机离线版.html         # 同文件，中文文件名方便粉丝识别
-├── fkj-christmas-tree-fanpack.zip# 粉丝分享包（HTML+教程+技能包）
+├── fkj-christmas-tree-fanpack.zip# 豆包技能包（仅 fkj-christmas-tree 技能目录）
 ├── docs/
 │   ├── preview.jpg               # 封面截图
 │   └── 手机使用教程.md
